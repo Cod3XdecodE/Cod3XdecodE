@@ -7,16 +7,3 @@
 *I build tools, break my own labs, and write down what I learn.*
 
 </div>
-
-<details>
-<summary><b>rules.txt</b></summary>
-
-<br>
-
-| | |
-| --- | --- |
-| `01` | Je m'entraîne uniquement sur des cibles qui m'appartiennent ou qui sont faites pour ça. <br> <sub>I only train on targets I own or that are made for it.</sub> |
-| `02` | Je publie les échecs et les limites avec les résultats. <br> <sub>I publish failures and limits along with results.</sub> |
-| `03` | Je préfère un résultat mesuré à une promesse. <br> <sub>I prefer a measured result to a promise.</sub> |
-
-</details>
