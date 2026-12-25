@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d">
+<title id="t">Cod3XdecodE</title>
+<desc id="d">Je construis des outils, je casse mes propres labos, je documente ce que j'apprends. we are fsociety.</desc>
+<style>
+.m{font:18px "DejaVu Sans Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.r{fill:#ff3434}.a{fill:#ff7138}.w{fill:#f2f2f2}.d{fill:#8a8a8a}
+.h{font:800 74px "DejaVu Sans Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.z{font:700 40px "DejaVu Sans Mono",Menlo,Consolas,"Liberation Mono",monospace}
+@keyframes type{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes g1{0%,91%,100%{transform:translate(0,0)}92%{transform:translate(-9px,2px)}94%{transform:translate(7px,-2px)}96%{transform:translate(-4px,0)}}
+@keyframes g2{0%,91%,100%{transform:translate(0,0)}92%{transform:translate(8px,-2px)}94%{transform:translate(-8px,2px)}96%{transform:translate(5px,0)}}
+@keyframes scan{from{transform:translateY(-120px)}to{transform:translateY(560px)}}
+.g1{animation:g1 5s infinite}.g2{animation:g2 5s infinite}.cur{animation:blink 1.1s infinite}.scan{animation:scan 7s linear infinite}
+.f1{animation:show .01s linear 0.60s both}
+.k2{transform-origin:264.0px 0;animation:type 0.30s steps(6) 0.95s both}
+.k3{transform-origin:48px 0;animation:type 0.73s steps(26) 1.55s both}
+.k4{transform-origin:48px 0;animation:type 0.81s steps(29) 2.40s both}
+.k5{transform-origin:48px 0;animation:type 0.92s steps(33) 3.33s both}
+.f6{animation:show .01s linear 4.67s both}
+.k7{transform-origin:264.0px 0;animation:type 0.70s steps(14) 5.02s both}
+.f8{animation:show .01s linear 6.02s both}
+.f9{animation:show .01s linear 6.52s both}
+.k10{transform-origin:264.0px 0;animation:type 0.50s steps(10) 6.87s both}
+.fin{animation:show .01s linear 7.67s both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.scan{display:none}}
+</style>
+<defs>
+<radialGradient id="glow" cx="50%" cy="22%" r="75%"><stop offset="0" stop-color="#4a0909"/><stop offset=".55" stop-color="#170505"/><stop offset="1" stop-color="#090909"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3434" stop-opacity="0"/><stop offset=".5" stop-color="#ff3434" stop-opacity=".09"/><stop offset="1" stop-color="#ff3434" stop-opacity="0"/></linearGradient>
+<pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.4" fill="#000" opacity=".32"/></pattern>
+<clipPath id="card"><rect width="900" height="560" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="900" height="560" fill="url(#glow)"/>
+<rect width="900" height="38" fill="#0d0d0d"/><circle cx="24" cy="19" r="6" fill="#ff3434"/><circle cx="44" cy="19" r="6" fill="#ff7138"/><circle cx="64" cy="19" r="6" fill="#4a4a4a"/>
+<text x="450.0" y="24" text-anchor="middle" class="m d" style="font-size:13px">fsociety — bash</text>
+<g text-anchor="middle" class="h"><text class="g1" x="447.0" y="138" fill="#ff3434" opacity=".75" textLength="620">COD3XDECODE</text><text class="g2" x="453.0" y="138" fill="#ff7138" opacity=".55" textLength="620">COD3XDECODE</text><text x="450.0" y="138" fill="#fff" textLength="620">COD3XDECODE</text></g>
+<rect x="48" y="176" width="804" height="1" fill="#ff3434" opacity=".45"/>
+<g class="f1">
+<text xml:space="preserve" x="48.0" y="236" class="m r" textLength="172.8">root@cod3xdecode</text>
+<text xml:space="preserve" x="220.8" y="236" class="m d" textLength="10.8">:</text>
+<text xml:space="preserve" x="231.6" y="236" class="m a" textLength="10.8">~</text>
+<text xml:space="preserve" x="242.4" y="236" class="m d" textLength="21.6"># </text>
+</g>
+<clipPath id="c2"><rect class="k k2" x="264.0" y="216" width="68.8" height="28"/></clipPath>
+<g clip-path="url(#c2)">
+<text xml:space="preserve" x="264.0" y="236" class="m w" textLength="64.8">whoami</text>
+</g>
+<clipPath id="c3"><rect class="k k3" x="48" y="248" width="284.8" height="28"/></clipPath>
+<g clip-path="url(#c3)">
+<text xml:space="preserve" x="48.0" y="268" class="m r" textLength="21.6">&gt; </text>
+<text xml:space="preserve" x="69.6" y="268" class="m w" textLength="259.2">Je construis des outils,</text>
+</g>
+<clipPath id="c4"><rect class="k k4" x="48" y="278" width="317.2" height="28"/></clipPath>
+<g clip-path="url(#c4)">
+<text xml:space="preserve" x="48.0" y="298" class="m r" textLength="21.6">&gt; </text>
+<text xml:space="preserve" x="69.6" y="298" class="m w" textLength="291.6">je casse mes propres labos,</text>
+</g>
+<clipPath id="c5"><rect class="k k5" x="48" y="308" width="360.4" height="28"/></clipPath>
+<g clip-path="url(#c5)">
+<text xml:space="preserve" x="48.0" y="328" class="m r" textLength="21.6">&gt; </text>
+<text xml:space="preserve" x="69.6" y="328" class="m w" textLength="334.8">je documente ce que j&#x27;apprends.</text>
+</g>
+<g class="f6">
+<text xml:space="preserve" x="48.0" y="372" class="m r" textLength="172.8">root@cod3xdecode</text>
+<text xml:space="preserve" x="220.8" y="372" class="m d" textLength="10.8">:</text>
+<text xml:space="preserve" x="231.6" y="372" class="m a" textLength="10.8">~</text>
+<text xml:space="preserve" x="242.4" y="372" class="m d" textLength="21.6"># </text>
+</g>
+<clipPath id="c7"><rect class="k k7" x="264.0" y="352" width="155.2" height="28"/></clipPath>
+<g clip-path="url(#c7)">
+<text xml:space="preserve" x="264.0" y="372" class="m w" textLength="151.2">cat outils.txt</text>
+</g>
+<g class="f8">
+<text xml:space="preserve" x="48.0" y="404" class="m a" textLength="64.8">python</text>
+<text xml:space="preserve" x="112.8" y="404" class="m d" textLength="54.0">  ·  </text>
+<text xml:space="preserve" x="166.8" y="404" class="m a" textLength="108.0">typescript</text>
+<text xml:space="preserve" x="274.8" y="404" class="m d" textLength="54.0">  ·  </text>
+<text xml:space="preserve" x="328.8" y="404" class="m a" textLength="64.8">docker</text>
+<text xml:space="preserve" x="393.6" y="404" class="m d" textLength="54.0">  ·  </text>
+<text xml:space="preserve" x="447.6" y="404" class="m a" textLength="108.0">kali linux</text>
+<text xml:space="preserve" x="555.6" y="404" class="m d" textLength="54.0">  ·  </text>
+<text xml:space="preserve" x="609.6" y="404" class="m a" textLength="108.0">postgresql</text>
+</g>
+<g class="f9">
+<text xml:space="preserve" x="48.0" y="448" class="m r" textLength="172.8">root@cod3xdecode</text>
+<text xml:space="preserve" x="220.8" y="448" class="m d" textLength="10.8">:</text>
+<text xml:space="preserve" x="231.6" y="448" class="m a" textLength="10.8">~</text>
+<text xml:space="preserve" x="242.4" y="448" class="m d" textLength="21.6"># </text>
+</g>
+<clipPath id="c10"><rect class="k k10" x="264.0" y="428" width="112.0" height="28"/></clipPath>
+<g clip-path="url(#c10)">
+<text xml:space="preserve" x="264.0" y="448" class="m w" textLength="108.0">./fsociety</text>
+</g>
+<g class="fin"><g class="z"><text class="g1" x="46" y="510" fill="#ff7138" opacity=".6" textLength="384">we are fsociety</text><text x="48" y="510" fill="#ff3434" textLength="384">we are fsociety</text></g><rect class="cur" x="444" y="479" width="20" height="36" fill="#ff3434"/></g>
+<rect width="900" height="560" fill="url(#lines)"/><rect class="scan" width="900" height="120" fill="url(#beam)"/>
+<rect x="1" y="1" width="898" height="558" rx="13" fill="none" stroke="#ff3434" stroke-opacity=".5" stroke-width="2"/>
+</g></svg>
